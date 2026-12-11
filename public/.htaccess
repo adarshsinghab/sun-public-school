@@ -1,0 +1,69 @@
+# ----------------------------------------------------------------------
+# Sun Public School - Production Apache / cPanel / LiteSpeed Configuration
+# ----------------------------------------------------------------------
+
+# Ensure index.html is the primary directory index
+DirectoryIndex index.html index.php index.htm
+
+# Prevent directory listings and allow symlinks
+Options -Indexes +FollowSymLinks
+
+# 1. Enable URL Rewriting for Single Page Application (SPA)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Security: Disable HTTP trace method
+  RewriteCond %{REQUEST_METHOD} ^(TRACE|TRACK)
+  RewriteRule .* - [F]
+
+  # PRIORITY 1: Explicit Admin Route Rewriting (Case-insensitive, with/without slash, with/without .html)
+  # Executed BEFORE any directory checks so Apache NEVER issues an HTTP redirect loop or 403 Forbidden
+  RewriteRule ^admin/?$ /index.html [L,NC,QSA]
+  RewriteRule ^admin/.*$ /index.html [L,NC,QSA]
+  RewriteRule ^admin\.html$ /index.html [L,NC,QSA]
+
+  # PRIORITY 2: Explicit SPA Route Rewriting
+  RewriteRule ^(gallery|admissions|academics|about|facilities|hostel|hostel-transport|houses|disclosures|contact)/?$ /index.html [L,NC,QSA]
+  RewriteRule ^(gallery|admissions|academics|about|facilities|hostel|hostel-transport|houses|disclosures|contact)/.*$ /index.html [L,NC,QSA]
+  RewriteRule ^(gallery|admissions|academics|about|facilities|hostel|hostel-transport|houses|disclosures|contact)\.html$ /index.html [L,NC,QSA]
+
+  # PRIORITY 3: Allow real existing files (JS, CSS, images, PDFs, fonts, webp)
+  RewriteCond %{REQUEST_FILENAME} -f
+  RewriteRule ^ - [L]
+
+  # PRIORITY 4: Allow real directories that contain actual files
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # PRIORITY 5: Catch-all SPA rewrite to root index.html
+  RewriteRule ^ /index.html [L,QSA]
+</IfModule>
+
+# 2. Modern Fallback for Apache 2.4+ when mod_rewrite is disabled or bypassed
+<IfModule !mod_rewrite.c>
+  FallbackResource /index.html
+</IfModule>
+
+# 3. Prevent Caching of HTML to ensure Instant Deployment Updates
+<IfModule mod_headers.c>
+  <FilesMatch "^(index\.html|404\.html|admin\.html)$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate, max-age=0"
+    Header set Pragma "no-cache"
+    Header set Expires "0"
+  </FilesMatch>
+
+  # Cache versioned assets (JS/CSS with content hashes)
+  <FilesMatch "\.(js|css|webp|png|jpg|jpeg|svg|woff2|woff)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
+
+# 4. Correct MIME Types
+<IfModule mod_mime.c>
+  AddType application/javascript js mjs
+  AddType text/css css
+  AddType image/webp webp
+  AddType application/json json
+  AddType application/pdf pdf
+</IfModule>

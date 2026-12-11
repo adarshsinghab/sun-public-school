@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/webp" href="/LOGO.webp" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <base href="/" />
+    
+    <!-- Primary SEO -->
+    <title>Sun Public School, Chandkhuri, Durg | CBSE English Medium Day Boarding & Residential School</title>
+    <meta name="title" content="Sun Public School, Chandkhuri, Durg | CBSE English Medium Day Boarding & Residential School" />
+    <meta name="description" content="Official website of Sun Public School, Chandkhuri, Durg (C.G.). CBSE Affiliation No. 3330215. Admissions open for Nursery to Class 12, Session 2026-27. English Medium, Day Boarding, and Separate Hostels." />
+    <meta name="keywords" content="Sun Public School, Sun Public School Durg, Sun Public School Chandkhuri, CBSE School Durg, Day Boarding School Chhattisgarh, Best School Durg Bhilai, Admission 2026-27" />
+
+    <!-- Anti-caching directives for instant deployment updates -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.sunschool.co.in/" />
+    <meta property="og:title" content="Sun Public School | Chandkhuri, Durg (C.G.)" />
+    <meta property="og:description" content="Inspiring academic excellence, character, and lifelong curiosity. CBSE Affiliation No. 3330215. Admissions Open Session 2026-27." />
+    <meta property="og:image" content="/assets/images/hero-campus.jpg" />
+
+    <!-- Google Fonts Preconnect & Stylesheet -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Instant Zero-Delay Website Preloader Inline Styles (Renders before any JS/CSS loads) -->
+    <style>
+      #site-preloader {
+        position: fixed;
+        inset: 0;
+        width: 100vw;
+        height: 100vh;
+        z-index: 999999;
+        background-color: #fafaf9;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        transition: opacity 0.25s ease-out, transform 0.25s ease-out;
+        font-family: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      }
+      #site-preloader.fade-out {
+        opacity: 0;
+        transform: scale(0.98);
+        pointer-events: none;
+      }
+      #site-preloader.hidden-preloader {
+        display: none !important;
+      }
+      .preloader-glow {
+        position: absolute;
+        width: 18rem;
+        height: 18rem;
+        border-radius: 9999px;
+        background-color: #fff2e0;
+        filter: blur(48px);
+        pointer-events: none;
+      }
+      .preloader-box {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 1.25rem;
+      }
+      .preloader-ring-wrapper {
+        position: relative;
+        width: 7.5rem;
+        height: 7.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 1.25rem;
+      }
+      .preloader-svg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        transform: rotate(-90deg);
+      }
+      .preloader-logo-frame {
+        position: relative;
+        width: 4.5rem;
+        height: 4.5rem;
+        border-radius: 9999px;
+        padding: 0.4rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #ffffff;
+        box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+        border: 1px solid #e2e8f0;
+      }
+      .preloader-logo-img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+      .preloader-title {
+        font-size: 1.35rem;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+        color: #0b1e36;
+        margin: 0 0 0.2rem 0;
+      }
+      .preloader-subtitle {
+        font-size: 0.7rem;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        color: #fa7908;
+        font-weight: 700;
+        margin: 0 0 1rem 0;
+      }
+      .preloader-status {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: #475569;
+        background: #ffffff;
+        padding: 0.3rem 0.8rem;
+        border-radius: 9999px;
+        border: 1px solid #e2e8f0;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+      }
+      .preloader-pulse-dot {
+        width: 0.45rem;
+        height: 0.45rem;
+        border-radius: 9999px;
+        background-color: #3969bb;
+        animation: preloaderPulse 1.2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+      }
+      @keyframes preloaderPulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.35; transform: scale(0.85); }
+      }
+      @keyframes preloaderSpinBlue {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes preloaderSpinOrange {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(720deg); }
+      }
+      .preloader-spin-blue {
+        transform-origin: 60px 60px;
+        animation: preloaderSpinBlue 1.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      }
+      .preloader-spin-orange {
+        transform-origin: 60px 60px;
+        animation: preloaderSpinOrange 1s linear infinite;
+      }
+    </style>
+  </head>
+  <body class="bg-[#fafaf9] text-slate-700 antialiased selection:bg-amber-100 selection:text-slate-900 overflow-x-hidden">
+    <!-- Instant Native Preloader: active immediately on millisecond 0 before scripts load -->
+    <div id="site-preloader" aria-label="Loading Sun Public School Portal">
+      <div class="preloader-glow"></div>
+      <div class="preloader-box">
+        <div class="preloader-ring-wrapper">
+          <svg class="preloader-svg" viewBox="0 0 120 120">
+            <circle cx="60" cy="60" r="52" fill="none" stroke="#e2e8f0" stroke-width="3.5" />
+            <circle class="preloader-spin-blue" cx="60" cy="60" r="52" fill="none" stroke="#3969bb" stroke-width="4" stroke-linecap="round" stroke-dasharray="326" stroke-dashoffset="110" />
+            <circle class="preloader-spin-orange" cx="60" cy="60" r="52" fill="none" stroke="#fa7908" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="326" stroke-dashoffset="280" />
+          </svg>
+          <div class="preloader-logo-frame">
+            <img src="/LOGO.webp" alt="Sun Public School Emblem" class="preloader-logo-img" />
+          </div>
+        </div>
+        <h1 class="preloader-title">SUN PUBLIC SCHOOL</h1>
+        <p class="preloader-subtitle">Chandkhuri, Durg • CBSE Affiliation No. 3330386</p>
+        <div class="preloader-status">
+          <span class="preloader-pulse-dot"></span>
+          <span>Opening Portal...</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Rapid zero-delay preloader dismiss coordinator -->
+    <script>
+      window.dismissSitePreloader = function() {
+        var loader = document.getElementById('site-preloader');
+        if (!loader || loader.classList.contains('fade-out')) return;
+        loader.classList.add('fade-out');
+        setTimeout(function() {
+          loader.classList.add('hidden-preloader');
+          if (loader.parentNode) loader.parentNode.removeChild(loader);
+        }, 260);
+      };
+      // User interaction instant dismiss
+      ['touchstart', 'click', 'keydown', 'wheel'].forEach(function(evt) {
+        window.addEventListener(evt, function() {
+          if (window.dismissSitePreloader) window.dismissSitePreloader();
+        }, { once: true, passive: true });
+      });
+      // Safety auto-dismiss: never block user for more than 1.2s regardless of network speed
+      setTimeout(function() {
+        if (window.dismissSitePreloader) window.dismissSitePreloader();
+      }, 1200);
+      window.addEventListener('load', function() {
+        setTimeout(function() {
+          if (window.dismissSitePreloader) window.dismissSitePreloader();
+        }, 400);
+      });
+    </script>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

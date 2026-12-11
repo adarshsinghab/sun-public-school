@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Production build & deployment archives
+dist/
+*.zip
+
+# Environment & local files
+.env
+.env.*
+*.local
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

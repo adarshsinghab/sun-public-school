@@ -1,0 +1,17 @@
+/admin /index.html 200
+/admin/* /index.html 200
+/admin.html /index.html 200
+/Admin /index.html 200
+/Admin/* /index.html 200
+/gallery /index.html 200
+/gallery/* /index.html 200
+/admissions /index.html 200
+/academics /index.html 200
+/about /index.html 200
+/facilities /index.html 200
+/hostel /index.html 200
+/hostel-transport /index.html 200
+/houses /index.html 200
+/disclosures /index.html 200
+/contact /index.html 200
+/* /index.html 200
